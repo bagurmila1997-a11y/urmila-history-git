@@ -1,1 +1,2 @@
 Git learning started
+Learning git status, add and commit
